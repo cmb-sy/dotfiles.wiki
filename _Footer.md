@@ -4,3 +4,7 @@
 ただし、.gitconfigファイルがすでにローカルにあると失敗するのでユーザディレクトリ直下から退避させる必要がある。
 <例>
 ln -s ~/dotfiles/.gitconfig ~/.gitconfig
+
+# メモ
+./zshrc読み込み
+source ~/.zshrc

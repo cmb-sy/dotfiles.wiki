@@ -5,6 +5,7 @@
 <例>
 - ln -s ~/dotfiles/.gitconfig ~/.gitconfig
 - ln -s ~/dotfiles/.zshrc ~/.zshrc
+- ln -s settings.json ~/Library/Application\ Support/Code/User/settings.json
 
 # メモ
 ./zshrc読み込み

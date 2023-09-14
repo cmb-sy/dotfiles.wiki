@@ -7,6 +7,9 @@
 - ln -s ~/dotfiles/.zshrc ~/.zshrc
 - ln -s settings.json ~/Library/Application\ Support/Code/User/settings.json
 
+シンボリックリンク削除
+unlink ~/Library/Application\ Support/Code/User/settings.json
+
 # メモ
 ./zshrc読み込み
 source ~/.zshrc
